@@ -1,0 +1,33 @@
+# Unity generated folders
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+UserSettings/
+MemoryCaptures/
+Recordings/
+
+# Visual Studio / JetBrains
+.vs/
+.idea/
+*.csproj
+*.sln
+*.user
+*.unityproj
+*.pidb
+*.suo
+
+# Plastic SCM
+.plastic/
+.utmp/
+
+# OS generated
+.DS_Store
+Thumbs.db
+
+# APKs and builds
+*.apk
+*.aab
+APK/
